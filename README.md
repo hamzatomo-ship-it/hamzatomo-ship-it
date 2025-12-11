@@ -1,4 +1,4 @@
-# Hi, I am Omowumi 👋🏾
+# Hi, I am Marsh 👋🏾
 
 I am a Biomedical Scientist transitioning into Software Development through the Coding Black Females Bootcamp.  
 Currently learning Python fundamentals and building beginner-friendly projects to develop my skills.  
