@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I am Omowumi 👋🏾
 
-<!--
-**hamzatomo-ship-it/hamzatomo-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Biomedical Scientist transitioning into Software Development through the Coding Black Females Bootcamp.  
+Currently learning Python fundamentals and building beginner-friendly projects to develop my skills.  
 
-Here are some ideas to get you started:
+## 🔧 Technologies I am Learning
+- Python  
+- Git & GitHub  
+- Programming fundamentals (data types, variables, logic, functions)  
+- HTML & CSS (coming soon)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 My Goals
+- Build strong foundations in coding  
+- Create beginner projects and grow my portfolio  
+- Transition into a tech role combining my science + software skills
+
+## 📫 Connect with me
+GitHub: https://github.com/hamzatomo-ship-it
+Email: hamzatomo@gmail.com
